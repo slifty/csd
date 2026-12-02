@@ -8,6 +8,7 @@ import {
 	matchesFilter,
 } from "./report-listing.ts";
 import { PREPARER_TYPES } from "./report.ts";
+import type { FrequencyChoice } from "./frequency.ts";
 import type { MadLibBlank } from "./mad-lib.ts";
 import type { ReportMode } from "./report-filter-url.ts";
 import type {
@@ -16,7 +17,6 @@ import type {
 	ReportListing,
 	ReportView,
 } from "./report-listing.ts";
-import type { FrequencyChoice } from "./frequency.ts";
 import type { PreparerType } from "./report.ts";
 
 interface QuickReportModifier {

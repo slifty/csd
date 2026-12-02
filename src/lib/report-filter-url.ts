@@ -1,12 +1,12 @@
 import { FREQUENCY_CHOICES, frequencyChoiceOf } from "./frequency.ts";
 import { RECIPIENT_GROUPS, REPORT_VIEWS } from "./report-listing.ts";
 import { FREQUENCIES, PREPARER_TYPES, REPORT_TYPES } from "./report.ts";
+import type { FrequencyChoice } from "./frequency.ts";
 import type {
 	RecipientGroupId,
 	ReportFilter,
 	ReportView,
 } from "./report-listing.ts";
-import type { FrequencyChoice } from "./frequency.ts";
 import type { Frequency, PreparerType, ReportType } from "./report.ts";
 
 const FILTER_PARAMS = {

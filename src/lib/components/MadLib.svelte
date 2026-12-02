@@ -42,8 +42,9 @@
 
 <div class="mad-lib">
 	<p class="sentence">
-		<span class="clause">I want to see {@render fill("frequency")} reports</span
-		>
+		<span class="clause">
+			I want to see {@render fill("frequency")} reports
+		</span>
 		<span class="clause">prepared by {@render fill("preparer")},</span>
 		<span class="clause">for {@render fill("recipient")},</span>
 		<span class="clause">related to {@render fill("section")}.</span>

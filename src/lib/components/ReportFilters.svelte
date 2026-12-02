@@ -15,12 +15,12 @@
 		policySections,
 	} from "#lib/report-listing.ts";
 	import { PREPARER_TYPES, REPORT_TYPES } from "#lib/report.ts";
+	import type { FrequencyChoice } from "#lib/frequency.ts";
 	import type {
 		RecipientGroupId,
 		ReportListing,
 		ReportView,
 	} from "#lib/report-listing.ts";
-	import type { FrequencyChoice } from "#lib/frequency.ts";
 	import type { PreparerType, ReportType } from "#lib/report.ts";
 
 	interface Props {

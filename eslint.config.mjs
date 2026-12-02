@@ -17,6 +17,9 @@ export default [
 				extraFileExtensions: [".svelte"],
 			},
 		},
+		settings: {
+			"import/internal-regex": String.raw`^(#lib|\$app)/`,
+		},
 	},
 	{
 		files: svelteFiles,

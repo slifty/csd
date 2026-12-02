@@ -200,7 +200,10 @@ Beyond those in CONTRIBUTORS.md:
 
 1. **No magic numbers** — pull them out into named constants.
 2. **Import ordering** — builtin, external, internal, parent, sibling, index,
-   object, type. No blank lines between groups. Nothing lints for this.
+   object, type. No blank lines between groups, and each group is alphabetized.
+   ESLint's `import/order` rule enforces this. `#lib/` and `$app/` count as
+   internal through `import/internal-regex` in the ESLint config. Add any new
+   import alias there, or the rule sorts its imports after the types.
 3. **Explicit return types** — required for all functions (except test files).
 4. **Type-only imports** — `verbatimModuleSyntax` is on, so type-only imports
    must use `import type`.
