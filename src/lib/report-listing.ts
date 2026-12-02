@@ -1,7 +1,7 @@
 import { frequencyChoiceOf } from "./frequency.ts";
 import { FREQUENCY_LABELS, REPORT_TYPE_LABELS } from "./report-labels.ts";
-import type { FrequencyChoice } from "./frequency.ts";
 import { PREPARER_TYPES, isRecurring } from "./report.ts";
+import type { FrequencyChoice } from "./frequency.ts";
 import type { Policy, PolicySection } from "./policy.ts";
 import type {
 	PreparerType,

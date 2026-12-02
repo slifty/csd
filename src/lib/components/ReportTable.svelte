@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { SvelteSet } from "svelte/reactivity";
-	import ReportTableRow from "./ReportTableRow.svelte";
 	import {
 		REPORT_COLUMN_COUNT,
 		REPORT_COLUMN_LABELS,
 	} from "#lib/report-labels.ts";
 	import { groupBySection } from "#lib/report-listing.ts";
+	import ReportTableRow from "./ReportTableRow.svelte";
 	import type { ReportListing } from "#lib/report-listing.ts";
 
 	interface Props {

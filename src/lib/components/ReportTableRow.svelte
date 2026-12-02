@@ -1,7 +1,4 @@
 <script lang="ts">
-	import type { Attachment } from "svelte/attachments";
-	import FrequencyPill from "./FrequencyPill.svelte";
-	import ReportTypeLabel from "./ReportTypeLabel.svelte";
 	import { formatIsoDate } from "#lib/dates.ts";
 	import { frequencyBandOf } from "#lib/frequency.ts";
 	import { boardDocsUrl, policyNumber } from "#lib/policy.ts";
@@ -10,7 +7,10 @@
 		REPORT_COLUMN_COUNT,
 		REPORT_COLUMN_LABELS,
 	} from "#lib/report-labels.ts";
+	import FrequencyPill from "./FrequencyPill.svelte";
+	import ReportTypeLabel from "./ReportTypeLabel.svelte";
 	import type { ReportListing } from "#lib/report-listing.ts";
+	import type { Attachment } from "svelte/attachments";
 
 	const { listing }: { listing: ReportListing } = $props();
 	const { report, policy } = $derived(listing);

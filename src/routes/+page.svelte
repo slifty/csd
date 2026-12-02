@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { resolve } from "$app/paths";
 	import PageHeader from "#lib/components/PageHeader.svelte";
+	import { resolve } from "$app/paths";
 </script>
 
 <svelte:head>

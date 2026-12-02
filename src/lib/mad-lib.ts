@@ -7,12 +7,12 @@ import {
 	policySections,
 } from "./report-listing.ts";
 import { PREPARER_TYPES } from "./report.ts";
+import type { FrequencyChoice } from "./frequency.ts";
 import type {
 	RecipientGroupId,
 	ReportFilter,
 	ReportListing,
 } from "./report-listing.ts";
-import type { FrequencyChoice } from "./frequency.ts";
 import type { PreparerType } from "./report.ts";
 
 type FilterPatch = Partial<ReportFilter>;

@@ -3,6 +3,7 @@ import {
 	createReportFilter,
 	createReportListing,
 } from "../../test/report-listing.ts";
+import { madLibBlanks } from "../mad-lib.ts";
 import {
 	DEFAULT_OPTION_ID,
 	QUICK_REPORTS,
@@ -14,10 +15,9 @@ import {
 	selectionFilter,
 	selectionsOf,
 } from "../quick-reports.ts";
-import { madLibBlanks } from "../mad-lib.ts";
-import type { QuickReport } from "../quick-reports.ts";
 import { UNFILTERED } from "../report-listing.ts";
 import { policies } from "../server/policies.ts";
+import type { QuickReport } from "../quick-reports.ts";
 
 const allSelections = QUICK_REPORTS.flatMap(selectionsOf);
 

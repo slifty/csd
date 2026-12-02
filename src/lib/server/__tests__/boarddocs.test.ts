@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { boardDocsItemHtml } from "./fixtures/board-docs-item.ts";
 import {
 	kindOfCode,
 	normalizeCode,
@@ -7,6 +6,7 @@ import {
 	parsePolicy,
 	parseSection,
 } from "../boarddocs.ts";
+import { boardDocsItemHtml } from "./fixtures/board-docs-item.ts";
 
 describe("parseBoardDocsDate", () => {
 	it("turns a long-form date into an ISO date", () => {

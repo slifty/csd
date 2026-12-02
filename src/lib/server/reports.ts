@@ -1,10 +1,10 @@
-import { compareCodes, policiesById } from "./policies.ts";
 import {
 	FREQUENCIES,
 	PREPARER_TYPES,
 	RECIPIENT_TYPES,
 	REPORT_TYPES,
 } from "../report.ts";
+import { compareCodes, policiesById } from "./policies.ts";
 import type { Policy } from "../policy.ts";
 import type { Preparer, Report } from "../report.ts";
 

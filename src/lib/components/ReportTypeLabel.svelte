@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { Attachment } from "svelte/attachments";
 	import {
 		REPORT_TYPE_DEFINITIONS,
 		REPORT_TYPE_LABELS,
 	} from "#lib/report-labels.ts";
 	import type { ReportType } from "#lib/report.ts";
+	import type { Attachment } from "svelte/attachments";
 
 	const { type, id }: { type: ReportType; id: string } = $props();
 	const label = $derived(REPORT_TYPE_LABELS[type]);

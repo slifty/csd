@@ -17,12 +17,8 @@ export default [
 				extraFileExtensions: [".svelte"],
 			},
 		},
-	},
-	// Rules the code does not pass yet. Each comes out of this block in a
-	// commit of its own, alongside whatever it took to satisfy it.
-	{
-		rules: {
-			"import/order": "off",
+		settings: {
+			"import/internal-regex": String.raw`^(#lib|\$app)/`,
 		},
 	},
 	{
